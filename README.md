@@ -35,12 +35,27 @@ English first, 中文輔助. Start from basic Python; no ML experience needed.
 
 Set Colab to **GPU** (Runtime → Change runtime type). CPU also works for every Stage 2 notebook.
 
+## Stage 3 — Computer vision
+
+| # | Notebook | Open |
+|---|---|---|
+| 3-01 | images_tensors | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage3/3-01_images_tensors.ipynb) |
+| 3-02 | cnn | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage3/3-02_cnn.ipynb) |
+| 3-03 | resnet | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage3/3-03_resnet.ipynb) |
+| 3-04 | augmentation | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage3/3-04_augmentation.ipynb) |
+| 3-05 | transfer_learning | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage3/3-05_transfer_learning.ipynb) |
+| 3-06 | detection_segmentation | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage3/3-06_detection_segmentation.ipynb) |
+| 3-07 | vision_language | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage3/3-07_vision_language.ipynb) |
+| 3-08 | checkpoint_mock_contest | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage3/3-08_checkpoint_mock_contest.ipynb) |
+
+Use a **GPU** runtime. `3-05` and `3-07` download the ResNet-18 ImageNet weights (≈ 45 MB) on first run.
+
 ## How it works
 
 1. Click **Open in Colab**, then **File → Save a copy in Drive**.
 2. Read the worked examples, then replace each `raise NotImplementedError` with your code.
 3. The `check(...)` line under each exercise prints ✅ or ❌. `summary()` shows your progress.
-4. Exercises go 🟢 Easy → 🟡 Medium → 🔴 Hard. `1-11` and `2-09` are 2-hour mock contests.
+4. Exercises go 🟢 Easy → 🟡 Medium → 🔴 Hard. `1-11`, `2-09` and `3-08` are 2-hour mock contests.
 
 ## Folders
 
@@ -50,5 +65,7 @@ Set Colab to **GPU** (Runtime → Change runtime type). CPU also works for every
 | `stage2/` | Stage 2 notebooks (PyTorch) |
 | `data/checkpoint1/` | data for the Stage 1 mock contest (synthetic) |
 | `data/checkpoint2/` | data for the Stage 2 mock contest (synthetic) |
+| `stage3/` | Stage 3 notebooks (computer vision) |
+| `data/checkpoint3/` | Fashion-MNIST subset for the Stage 3 mock contest (MIT License, Zalando SE) |
 
 Lesson pages, videos and the full course map are on the course website.
