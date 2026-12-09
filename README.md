@@ -66,6 +66,20 @@ Use a **GPU** runtime. `3-05` and `3-07` download the ResNet-18 ImageNet weights
 
 Use a **GPU** runtime. `4-06` and `4-09` download `google/bert_uncased_L-2_H-128_A-2` (≈ 17 MB) from Hugging Face on first run.
 
+## Stage 5 — Generative models
+
+| # | Notebook | Open |
+|---|---|---|
+| 5-01 | autoencoders | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage5/5-01_autoencoders.ipynb) |
+| 5-02 | vae | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage5/5-02_vae.ipynb) |
+| 5-03 | conditional_generation | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage5/5-03_conditional_generation.ipynb) |
+| 5-04 | gans | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage5/5-04_gans.ipynb) |
+| 5-05 | diffusion | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage5/5-05_diffusion.ipynb) |
+| 5-06 | evaluating_generation | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage5/5-06_evaluating_generation.ipynb) |
+| 5-07 | checkpoint_mock_contest | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage5/5-07_checkpoint_mock_contest.ipynb) |
+
+Use a **GPU** runtime. The notebooks load `data/checkpoint3/train.npz` (Fashion-MNIST subset) and the judge networks in `data/stage5/`.
+
 ## How it works
 
 1. Click **Open in Colab**, then **File → Save a copy in Drive**.
@@ -85,5 +99,7 @@ Use a **GPU** runtime. `4-06` and `4-09` download `google/bert_uncased_L-2_H-128
 | `data/checkpoint3/` | Fashion-MNIST subset for the Stage 3 mock contest (MIT License, Zalando SE) |
 | `stage4/` | Stage 4 notebooks (NLP & audio) |
 | `data/checkpoint4/` | data for the Stage 4 mock contest (synthetic) |
+| `stage5/` | Stage 5 notebooks (generative models) |
+| `data/stage5/` | fixed judge networks for scoring generated images (Fashion-MNIST, shapes) |
 
 Lesson pages, videos and the full course map are on the course website.
