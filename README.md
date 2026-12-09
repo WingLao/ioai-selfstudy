@@ -80,6 +80,18 @@ Use a **GPU** runtime. `4-06` and `4-09` download `google/bert_uncased_L-2_H-128
 
 Use a **GPU** runtime. The notebooks load `data/checkpoint3/train.npz` (Fashion-MNIST subset) and the judge networks in `data/stage5/`.
 
+## Stage 6 — Contest training
+
+| # | Notebook | Open |
+|---|---|---|
+| 6-01 | contest_workflow | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage6/6-01_contest_workflow.ipynb) |
+| 6-02 | ml_template | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage6/6-02_ml_template.ipynb) |
+| 6-03 | nlp_template | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage6/6-03_nlp_template.ipynb) |
+| 6-04 | cv_template | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage6/6-04_cv_template.ipynb) |
+| 6-05 | part2_skills | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage6/6-05_part2_skills.ipynb) |
+
+6.02–6.04 follow the MOAI 2025 format (Part 1 fixed functions, Part 2 scaled score) on the practice data in `data/stage6/`. The 6-hour mock contests use the official IOAI notebooks — see the course site.
+
 ## How it works
 
 1. Click **Open in Colab**, then **File → Save a copy in Drive**.
@@ -101,5 +113,7 @@ Use a **GPU** runtime. The notebooks load `data/checkpoint3/train.npz` (Fashion-
 | `data/checkpoint4/` | data for the Stage 4 mock contest (synthetic) |
 | `stage5/` | Stage 5 notebooks (generative models) |
 | `data/stage5/` | fixed judge networks for scoring generated images (Fashion-MNIST, shapes) |
+| `stage6/` | Stage 6 notebooks (contest workflow, ML / NLP / CV templates, Part 2 skills) |
+| `data/stage6/` | practice data for the Stage 6 templates (hiking routes, emotion messages) |
 
 Lesson pages, videos and the full course map are on the course website.
