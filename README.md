@@ -50,6 +50,22 @@ Set Colab to **GPU** (Runtime → Change runtime type). CPU also works for every
 
 Use a **GPU** runtime. `3-05` and `3-07` download the ResNet-18 ImageNet weights (≈ 45 MB) on first run.
 
+## Stage 4 — NLP & audio
+
+| # | Notebook | Open |
+|---|---|---|
+| 4-01 | text_to_numbers | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage4/4-01_text_to_numbers.ipynb) |
+| 4-02 | word_embeddings | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage4/4-02_word_embeddings.ipynb) |
+| 4-03 | rnn_lstm | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage4/4-03_rnn_lstm.ipynb) |
+| 4-04 | attention | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage4/4-04_attention.ipynb) |
+| 4-05 | transformers | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage4/4-05_transformers.ipynb) |
+| 4-06 | bert_finetuning | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage4/4-06_bert_finetuning.ipynb) |
+| 4-07 | language_models | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage4/4-07_language_models.ipynb) |
+| 4-08 | audio | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage4/4-08_audio.ipynb) |
+| 4-09 | checkpoint_mock_contest | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage4/4-09_checkpoint_mock_contest.ipynb) |
+
+Use a **GPU** runtime. `4-06` and `4-09` download `google/bert_uncased_L-2_H-128_A-2` (≈ 17 MB) from Hugging Face on first run.
+
 ## How it works
 
 1. Click **Open in Colab**, then **File → Save a copy in Drive**.
@@ -67,5 +83,7 @@ Use a **GPU** runtime. `3-05` and `3-07` download the ResNet-18 ImageNet weights
 | `data/checkpoint2/` | data for the Stage 2 mock contest (synthetic) |
 | `stage3/` | Stage 3 notebooks (computer vision) |
 | `data/checkpoint3/` | Fashion-MNIST subset for the Stage 3 mock contest (MIT License, Zalando SE) |
+| `stage4/` | Stage 4 notebooks (NLP & audio) |
+| `data/checkpoint4/` | data for the Stage 4 mock contest (synthetic) |
 
 Lesson pages, videos and the full course map are on the course website.
