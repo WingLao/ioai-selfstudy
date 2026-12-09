@@ -19,18 +19,36 @@ English first, 中文輔助. Start from basic Python; no ML experience needed.
 | 1-10 | unsupervised | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage1/1-10_unsupervised.ipynb) |
 | 1-11 | checkpoint_mock_contest | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage1/1-11_checkpoint_mock_contest.ipynb) |
 
+## Stage 2 — Neural networks & PyTorch
+
+| # | Notebook | Open |
+|---|---|---|
+| 2-01 | neural_network | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage2/2-01_neural_network.ipynb) |
+| 2-02 | backprop | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage2/2-02_backprop.ipynb) |
+| 2-03 | from_scratch | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage2/2-03_from_scratch.ipynb) |
+| 2-04 | tensors_autograd | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage2/2-04_tensors_autograd.ipynb) |
+| 2-05 | training_loop | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage2/2-05_training_loop.ipynb) |
+| 2-06 | activations_outputs | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage2/2-06_activations_outputs.ipynb) |
+| 2-07 | training_well | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage2/2-07_training_well.ipynb) |
+| 2-08 | regularisation | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage2/2-08_regularisation.ipynb) |
+| 2-09 | checkpoint_mock_contest | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WingLao/ioai-selfstudy/blob/main/stage2/2-09_checkpoint_mock_contest.ipynb) |
+
+Set Colab to **GPU** (Runtime → Change runtime type). CPU also works for every Stage 2 notebook.
+
 ## How it works
 
 1. Click **Open in Colab**, then **File → Save a copy in Drive**.
 2. Read the worked examples, then replace each `raise NotImplementedError` with your code.
 3. The `check(...)` line under each exercise prints ✅ or ❌. `summary()` shows your progress.
-4. Exercises go 🟢 Easy → 🟡 Medium → 🔴 Hard. `1-11` is a 2-hour mock contest.
+4. Exercises go 🟢 Easy → 🟡 Medium → 🔴 Hard. `1-11` and `2-09` are 2-hour mock contests.
 
 ## Folders
 
 | Folder | Content |
 |---|---|
 | `stage1/` | lesson notebooks |
+| `stage2/` | Stage 2 notebooks (PyTorch) |
 | `data/checkpoint1/` | data for the Stage 1 mock contest (synthetic) |
+| `data/checkpoint2/` | data for the Stage 2 mock contest (synthetic) |
 
 Lesson pages, videos and the full course map are on the course website.
